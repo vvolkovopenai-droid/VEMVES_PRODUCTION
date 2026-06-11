@@ -13,11 +13,12 @@
   <body>
     <header class="hero">
       <p class="hero__eyebrow">AI in Dev · митап-практикум</p>
-      <h1 class="hero__title">Четыре парадигмы AI<br />в разработке за пять лет</h1>
+      <h1 class="hero__title">Шесть парадигм AI<br />в разработке за пять лет</h1>
       <p class="hero__lead">
         От автодополнения строки до автономных агентов, которые берут задачу
         «на ночь» и приносят PR к утру.
       </p>
+      <button class="quiz-trigger" id="open-quiz">Узнать свой этап</button>
     </header>
 
     <main class="timeline-wrap">
@@ -28,9 +29,20 @@
       <p>Шаблон практикума · добавь свою веху в <code>data.js</code> и открой PR.</p>
     </footer>
 
+    <div id="quiz-modal" class="modal" aria-hidden="true">
+      <div class="modal__overlay" data-close></div>
+      <div class="modal__content">
+        <button class="modal__close" data-close aria-label="Закрыть">&times;</button>
+        <div id="quiz-container">
+          <!-- Контент анкеты будет здесь -->
+        </div>
+      </div>
+    </div>
+
     <!-- Классические скрипты: работают двойным кликом по index.html (file://) и на Pages. -->
     <script src="data.js"></script>
     <script src="app.js"></script>
+    <script src="quiz.js"></script>
     <script>
       renderTimeline(MILESTONES, document.getElementById('timeline'));
     </script>
